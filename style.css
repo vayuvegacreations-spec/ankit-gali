@@ -1,6 +1,6 @@
 @font-face{font-family:Say;src:url(fonts/say.woff2) format("woff2");font-weight:100 900;font-stretch:75% 125%;font-display:swap}
 @font-face{font-family:Head;src:url(fonts/head.woff2) format("woff2");font-weight:400;font-display:swap}
-:root{--bg:#050308;--ink:#ffe7c2;--soft:#ffd9a6;--hot:#ffb547;--e:clamp(1.25rem,3.4vw,4rem)}
+:root{--bg:#050308;--ink:#ffe7c2;--soft:#c4683f;--hot:#ffb547;--e:clamp(1.25rem,3.4vw,4rem)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{background:var(--bg);-webkit-text-size-adjust:100%}
 body{color:var(--ink);font:500 1.15rem/1.42 Say,"Trebuchet MS",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -12,15 +12,16 @@ a{color:inherit}
 header{position:fixed;inset:0 0 auto;z-index:5;padding:1rem var(--e);pointer-events:none}
 nav{display:flex;gap:1.9rem}
 nav a{pointer-events:auto;min-height:44px;display:inline-flex;align-items:center;text-decoration:none;font-weight:700;font-stretch:112%;font-size:1.02rem;text-transform:capitalize;color:var(--soft);transition:color .25s}
-nav a:hover{color:#fff3df}nav a[aria-current]{color:var(--hot)}
+nav a:hover{color:#ffb98a}nav a[aria-current]{color:var(--hot)}
 #play{--c:12px;position:fixed;right:var(--e);bottom:clamp(1.5rem,5vh,3.2rem);z-index:5;display:inline-flex;align-items:center;gap:.8rem;min-height:56px;padding:0 1.5rem 0 1.1rem;border:0;border-radius:18px;background:var(--hot);color:#1a0705;font:750 1.12rem/1 Say,sans-serif;font-stretch:112%;cursor:pointer;transition:background .2s}
 #play:hover{background:#ffcd80}#play svg{width:26px;height:26px;fill:currentColor}#play .b,[aria-pressed=true]#play .a{display:none}[aria-pressed=true]#play .b{display:block}
 .wait{position:fixed;left:var(--e);bottom:clamp(1.5rem,5vh,3.2rem);z-index:4}.ready .wait{display:none}
 main{position:relative;z-index:2}
+.bright nav a{color:#2a0f1c}.bright nav a[aria-current]{color:#000}
 .beat{height:100vh;height:100svh}.ready{touch-action:pinch-zoom;overscroll-behavior-y:none}
 .say{position:fixed;left:var(--e);bottom:clamp(1.5rem,5vh,3.2rem);max-width:min(64rem,100% - 2*var(--e));visibility:hidden;pointer-events:none}
 .on .say{visibility:visible}.live a{pointer-events:auto}
-h1,h2{color:#f2a94c;filter:blur(.35px);font:400 clamp(1.5rem,2.75vw,3.6rem)/1.08 Head,Impact,sans-serif;text-transform:uppercase}
+h1,h2{color:#e0702f;filter:blur(.35px);font:400 clamp(1.5rem,2.75vw,3.6rem)/1.08 Head,Impact,sans-serif;text-transform:uppercase}
 .say p{padding-top:.9rem;color:var(--soft);font-size:clamp(1.08rem,1.25vw,1.5rem)}
 .w{--x:-1;display:block;width:max-content;max-width:100%;transform:translate3d(calc(var(--x)*24vw),0,0) skewX(calc(var(--x)*24deg));opacity:calc(1 - max(var(--x),0 - var(--x))*1.6)}
 .acts{display:flex;gap:1.4rem;align-items:center;flex-wrap:wrap}
